@@ -1,9 +1,9 @@
 # Real-Time Traffic Speed Prediction 🚦
 
-Complete Data Science & Machine Learning project utilizing PyTorch and Streamlit. This project predicts real-time traffic speeds by generating a realistic synthetic dataset and feeding it through a multi-layer PyTorch neural network.
+Complete Data Science & Machine Learning project utilizing PyTorch and Streamlit. This project predicts real-time traffic speeds using a provided Kaggle dataset and feeding it through a multi-layer PyTorch neural network.
 
 ## 🌟 Features
-- **Data Generation:** Procedurally generates a realistic dataset simulating traffic hours, limits, volume, and conditions.
+- **Data Preparation:** Uses a Kaggle traffic dataset with volume, speed, and environmental attributes.
 - **Deep Learning:** Uses PyTorch (Feedforward Neural Net) with Dropout and Batch Normalization.
 - **Data Visualization & Analytics:** Exports 8 high-quality plots directly to PNG depicting variables like regression correlations and error distribution.
 - **Interactive UI:** Leverages Streamlit for a 5-page functional application including statistical overviews and a live inference sandbox.
@@ -19,10 +19,7 @@ Complete Data Science & Machine Learning project utilizing PyTorch and Streamlit
    ```bash
    pip install -r requirements.txt
    ```
-2. Generate synthetic data:
-   ```bash
-   python generate_dataset.py
-   ```
+2. Place the Kaggle dataset CSV in `dataset/traffic_dataset.csv`.
 3. Train the model:
    ```bash
    python train.py
@@ -40,7 +37,6 @@ traffic_prediction/
 ├── train.py                # Training / plotting logic
 ├── predict.py              # Extracted inference logic
 ├── preprocess.py           # Shared statics/helpers
-├── generate_dataset.py     # Data builder
 ├── dataset/                # Raw inputs
 └── output/                 # Exported charts and checkpoints
 ```
